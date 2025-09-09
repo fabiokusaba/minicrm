@@ -1,0 +1,24 @@
+### POST criar clientes
+POST http://localhost:8080/clientes
+Content-Type: application/json
+
+{
+    "nome": "Fabio Kusaba",
+    "email": "fabio@rocketseat.com"
+}
+
+### GET buscar clientes
+GET http://localhost:8080/clientes
+
+
+### POST adicionar contato no cliente
+POST http://localhost:8080/clientes/1/contatos
+Content-Type: application/json
+
+{
+    "tipo": "TELEFONE",
+    "valor": "18997478787"
+}
+
+### GET buscar contatos do cliente
+GET http://localhost:8080/clientes/1/contatos
